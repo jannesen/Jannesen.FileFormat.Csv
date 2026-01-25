@@ -32,7 +32,6 @@ dotnet_diagnostic.CA1032.severity = none
 dotnet_diagnostic.IDE0017.severity = error
 dotnet_diagnostic.IDE0029.severity = error
 dotnet_diagnostic.IDE0030.severity = error
-dotnet_diagnostic.IDE0031.severity = error
 dotnet_diagnostic.IDE0038.severity = error
 dotnet_diagnostic.IDE0044.severity = error
 dotnet_diagnostic.IDE0051.severity = error
